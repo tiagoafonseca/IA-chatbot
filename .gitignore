@@ -1,0 +1,13 @@
+# Dependências (recriadas com npm install)
+node_modules/
+
+# Ficheiros gerados pelo build
+dist/
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
