@@ -16,6 +16,6 @@ test("todas as intenções têm uma resposta", () => {
   for (const intent of intents) {
     // Verifica que existe uma resposta para intent.name.
     // Pista: assert.ok(valor, mensagem) falha se o valor for undefined.
-    assert.ok(getReply(intent.name), responses[intent.name]);
+    assert.ok(responses[intent.name], `Falta a resposta para "${intent.name}"`);
   }
 });

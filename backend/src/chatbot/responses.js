@@ -3,5 +3,6 @@ export const responses = {
   agradecimento: "De nada!",
   despedida: "Até à próxima!",
   saudacao: "Olá! Em que posso ajudar?",
+  piada: "AHAHA boa piada! Tens mais?",
   desconhecida: "Desculpa, não percebi. Podes dizer de outra forma?",
 };
