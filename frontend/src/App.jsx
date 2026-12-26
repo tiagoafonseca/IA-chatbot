@@ -1,5 +1,6 @@
 import { useState } from "react";
 
+// componente App
 function App() {
   const [messages, setMessages] = useState([
     { id: "inicio", author: "bot", text: "Olá! Em que posso ajudar?" },
@@ -9,12 +10,25 @@ function App() {
   function handleSubmit(event) {
     event.preventDefault();
 
-    const text = draft.trim();
-    if (text === "") return;
+    const userText = draft.trim();
+    if (userText === "") return;
 
-    const userMessage = { id: crypto.randomUUID(), author: "user", text };
-    setMessages([...messages, userMessage]);
+    const userMessage = {
+      id: crypto.randomUUID(),
+      author: "user",
+      text: userText,
+    };
+    setMessages((current) => [...current, userMessage]);
     setDraft("");
+
+    const botText = "Recebi: " + userMessage.text;
+
+    const botMessage = {
+      id: crypto.randomUUID(),
+      author: "bot",
+      text: botText,
+    };
+    setMessages((current) => [...current, botMessage]);
   }
 
   return (
